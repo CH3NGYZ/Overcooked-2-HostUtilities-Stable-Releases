@@ -644,11 +644,11 @@
     "changelog": "安装后需重启游戏，然后才能通过 P 键打开配置面板。"
   },
   "modsettingsmanager": {
-    "tag": "v1.1.1",
-    "version": "1.1.1",
-    "url": "https://github.com/CH3NGYZ/Overcooked-2-ModSettings/releases/download/v1.1.1/OC2ModSettings-v1.1.1.zip",
-    "size": 72526,
-    "sha256": "89b0d139bcc37c8f2e3fca0fd9117536fa0a353b1c4b825b531b05c7ec2abbcc",
-    "changelog": "胡闹厨房2原生MOD管理器。安装后点击波浪号键打开，或在厨师选项卡中打开入口。"
+    "tag": "v1.3.1",
+    "version": "1.3.1",
+    "url": "https://github.com/CH3NGY2/Overcooked-2-ModSettings/releases/download/v1.3.1/OC2ModSettings-v1.3.1.zip",
+    "size": 87055,
+    "sha256": "8adec7b3295ebbda3757209a7766b59a96caeaf665f195b2d89fc144c92181f6",
+    "changelog": "胡闹厨房2原生MOD管理器。默认呼出键为波浪号，也可在厨师选项卡中打开，呼出面板后左下角可修改呼出键。本次安装后需重启游戏。"
   }
 }
