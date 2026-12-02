@@ -459,11 +459,10 @@
         "resourceFormat": 1,
         "forceUpdate": false,
         "changelogs": {
-          "zh-cn": "刷分模式是一种精简模式。开启后会关闭街机 MOD 的所有自定义面板（包括聊天面板），以及刷分时很少用到的功能。它不会对刷分产生任何增益。\n\n许多玩家误开刷分模式后反馈：「为什么聊天面板打不开了？」或「为什么很多功能都不见了？」\n\n因此，本版本隐藏了刷分模式的开关。确实需要使用时，请退出游戏，在 CFG 配置文件的 [Hidden] 分区找到 Use_Score_Mode，将其设为 true，再启动游戏。\n\n普通玩家请保持关闭，不要尝试开启刷分模式。",
-          "zh-tw": "刷分模式是一種精簡模式。開啟後會關閉街機 MOD 的所有自訂面板（包括聊天面板），以及刷分時很少用到的功能。它不會帶來任何刷分優勢。\n\n許多玩家誤開刷分模式後回報：「為什麼聊天面板打不開了？」或「為什麼很多功能都不見了？」\n\n因此，本版本隱藏了刷分模式的開關。確實需要使用時，請退出遊戲，在 CFG 設定檔的 [Hidden] 區段找到 Use_Score_Mode，將它設為 true，再啟動遊戲。\n\n一般玩家請保持關閉，不要嘗試開啟刷分模式。",
-          "en-us": "Score Mode is a lightweight mode. It disables all custom panels in the arcade mod, including the chat panel, and features rarely used when going for high scores. It does not give any scoring advantage.\n\nMany players enabled Score Mode by mistake and asked why they could no longer open the chat panel or find many of the mod's features.\n\nThis release hides the Score Mode toggle. If you specifically need it, close the game, set Use_Score_Mode to true in the [Hidden] section of the CFG file, and start the game again.\n\nFor normal play, leave Score Mode off.",
-          "ko-kr": "점수 모드는 기능을 줄인 간소화 모드입니다. 켜면 채팅 패널을 포함한 아케이드 모드의 모든 사용자 지정 패널과 점수 기록에 거의 쓰이지 않는 기능이 꺼집니다. 점수를 더 얻는 데 도움이 되지는 않습니다.\n\n많은 플레이어가 실수로 점수 모드를 켠 뒤 채팅 패널이 열리지 않거나 여러 기능이 사라졌다고 알려 주셨습니다.\n\n그래서 이번 버전에서는 점수 모드 스위치를 숨겼습니다. 꼭 필요한 경우 게임을 종료하고 CFG 설정 파일의 [Hidden] 섹션에서 Use_Score_Mode를 true로 바꾼 뒤 게임을 다시 시작하세요.\n\n일반적으로 플레이할 때는 점수 모드를 끈 상태로 두세요.",
-          "ja-jp": "スコア稼ぎモードは、機能を絞った軽量モードです。有効にすると、チャットパネルを含むアーケード MOD のすべてのカスタムパネルと、スコア稼ぎでほとんど使わない機能が無効になります。スコア稼ぎに有利になる効果はありません。\n\n誤ってこのモードを有効にしたプレイヤーから、チャットパネルが開けなくなった、いろいろな機能が見当たらなくなったという報告が多く寄せられました。\n\nそのため、今回のバージョンではスコア稼ぎモードの切り替え項目を非表示にしました。必要な場合はゲームを終了し、CFG 設定ファイルの [Hidden] セクションにある Use_Score_Mode を true に変更してから、ゲームを起動し直してください。\n\n通常のプレイでは、スコア稼ぎモードを無効のままにしてください。"
+            "zh-cn": "刷分模式是一种精简模式。开启后会关闭街机 MOD 的所有自定义面板（包括聊天面板），以及刷分时很少用到的功能。它不会对刷分产生任何增益。\n许多玩家误开刷分模式后反馈：「为什么聊天面板打不开了？」或「为什么很多功能都不见了？」\n因此，本版本隐藏了刷分模式的开关。确实需要使用时，请退出游戏，在 CFG 配置文件的 [Hidden] 分区找到 Use_Score_Mode，将其设为 true，再启动游戏。\n普通玩家请保持关闭，不要尝试开启刷分模式。",
+            "zh-tw": "刷分模式是一種精簡模式。開啟後會關閉街機 MOD 的所有自訂面板（包括聊天面板），以及刷分時很少用到的功能。它不會帶來任何刷分優勢。\n許多玩家誤開刷分模式後回報：「為什麼聊天面板打不開了？」或「為什麼很多功能都不見了？」\n因此，本版本隱藏了刷分模式的開關。確實需要使用時，請退出遊戲，在 CFG 設定檔的 [Hidden] 區段找到 Use_Score_Mode，將它設為 true，再啟動遊戲。\n一般玩家請保持關閉，不要嘗試開啟刷分模式。",
+            "en-us": "Score Mode is a lightweight mode. It disables all custom panels in the arcade mod, including the chat panel, and features rarely used when going for high scores. It does not give any scoring advantage.\nMany players enabled Score Mode by mistake and asked why they could no longer open the chat panel or find many of the mod's features.\nThis release hides the Score Mode toggle. If you specifically need it, close the game, set Use_Score_Mode to true in the [Hidden] section of the CFG file, and start the game again.\nFor normal play, leave Score Mode off.",
+            "ko-kr": "점수 모드는 기능을 줄인 간소화 모드입니다. 켜면 채팅 패널을 포함한 아케이드 모드의 모든 사용자 지정 패널과 점수 기록에 거의 쓰이지 않는 기능이 꺼집니다. 점수를 더 얻는 데 도움이 되지는 않습니다.\n많은 플레이어가 실수로 점수 모드를 켠 뒤 채팅 패널이 열리지 않거나 여러 기능이 사라졌다고 알려 주셨습니다.\n그래서 이번 버전에서는 점수 모드 스위치를 숨겼습니다. 꼭 필요한 경우 게임을 종료하고 CFG 설정 파일의 [Hidden] 섹션에서 Use_Score_Mode를 true로 바꾼 뒤 게임을 다시 시작하세요.\n일반적으로 플레이할 때는 점수 모드를 끈 상태로 두세요."
         },
         "tag": "v2.0.5",
         "version": "2.0.5",
@@ -484,8 +483,7 @@
           "zh-cn": "优化启动时的检测更新流程",
           "zh-tw": "最佳化啟動時的更新檢查流程",
           "en-us": "Improved the update check at startup.",
-          "ko-kr": "시작 시 업데이트 확인 절차를 개선했습니다.",
-          "ja-jp": "起動時のアップデート確認処理を改善しました。"
+          "ko-kr": "시작 시 업데이트 확인 절차를 개선했습니다."
         },
         "tag": "v2.0.4",
         "version": "2.0.4",
@@ -506,8 +504,7 @@
           "zh-cn": "修复主菜单一键退出无响应的问题：客机可以退房，主机可以解散房间。",
           "zh-tw": "修正主選單一鍵退出沒有反應的問題：客機可以離開房間，主機可以解散房間。",
           "en-us": "Fixed an issue where Quick Exit did not respond in the main menu. Clients can now leave the lobby, and hosts can disband it.",
-          "ko-kr": "메인 메뉴에서 빠른 나가기가 작동하지 않던 문제를 수정했습니다. 이제 게스트는 방을 나갈 수 있고, 호스트는 방을 해산할 수 있습니다.",
-          "ja-jp": "メインメニューでクイック退出が反応しない問題を修正しました。ゲストはルームから退出でき、ホストはルームを解散できます。"
+          "ko-kr": "메인 메뉴에서 빠른 나가기가 작동하지 않던 문제를 수정했습니다. 이제 게스트는 방을 나갈 수 있고, 호스트는 방을 해산할 수 있습니다."
         },
         "tag": "v2.0.3",
         "version": "2.0.3",
@@ -528,8 +525,7 @@
           "zh-cn": "修复客机掉线后无法通过链接再次加入的问题。",
           "zh-tw": "修正客機斷線後無法透過連結再次加入的問題。",
           "en-us": "Fixed an issue where clients could not rejoin via a link after disconnecting.",
-          "ko-kr": "클라이언트의 연결이 끊긴 후 링크를 통해 다시 참가할 수 없던 문제를 수정했습니다.",
-          "ja-jp": "クライアントが切断された後、リンクから再参加できない問題を修正しました。"
+          "ko-kr": "클라이언트의 연결이 끊긴 후 링크를 통해 다시 참가할 수 없던 문제를 수정했습니다."
         },
         "tag": "v2.0.2",
         "version": "2.0.2",
@@ -550,8 +546,7 @@
           "zh-cn": "修复❝刷新房间状态按钮不可点的问题。",
           "zh-tw": "修復❝無法點擊刷新房間狀態按鈕的問題。",
           "en-us": "Fixed❝The Refresh Room State button could not be clicked.",
-          "ko-kr": "수정❝방 상태 새로 고침 버튼을 클릭할 수 없던 문제를 수정했습니다.",
-          "ja-jp": "修正❝ルーム状態の更新ボタンをクリックできなかった問題を修正しました。"
+          "ko-kr": "수정❝방 상태 새로 고침 버튼을 클릭할 수 없던 문제를 수정했습니다."
         },
         "tag": "v2.0.1",
         "version": "2.0.1",
