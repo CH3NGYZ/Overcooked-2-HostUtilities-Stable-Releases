@@ -569,65 +569,41 @@
         "minModVersion": "1.9.0",
         "resourceFormat": 1,
         "changelog": "降低音频音量。",
-        "sourceCommit": "5dcde704c73b2355e4fd2fa0789a3e6582295c76",
+        "sourceCommit": "2aeeba2361b0645271c66abf9ad0296e36e808c9",
         "assets": [
           {
             "name": "HostUtilities.Resources.zip",
-            "size": 9324884,
-            "sha256": "b2de46b26555245b24555041eb87ea6dbb341d7d7b7f21553302ba903bc6fc16"
+            "size": 9324882,
+            "sha256": "d1911e088bcb6c983e610cb7a192dce7a6a584e8f1a256769bf14221112ad299"
           },
           {
             "name": "HostUtilities.Resources.manifest",
             "size": 70749,
-            "sha256": "ef42d8cbc727da7b31993edbc34c37a40b809258b75e790d7826873aa3cd6db2"
+            "sha256": "f7d9414007f3d1d2c440d9d75a0c42e311ad3e51244baea22a98cfbe5933a1a5"
           },
           {
             "name": "release-metadata.json",
-            "size": 551,
-            "sha256": "658543a248bcdb0e3777e745bcf35e1d15dd200bdcf735920f0f2b43fa97b804"
+            "size": 1004,
+            "sha256": "c93ee020cd6574e7ab44aee3e1dee1e54d87e030cf542af66aac047f33827bb5"
           }
         ],
-        "publishedAt": "2026-10-16T13:56:05Z",
+        "publishedAt": "2026-12-03T11:34:23Z",
         "changelogSha256": "696cddfefb3d1c47bc130f1722853cf2a4908e474df084c294a3524916abaeec",
         "changelogs": {
-          "zh-cn": "降低音频音量。",
           "en-us": "Reduced audio volume.",
-          "ko-kr": "오디오 볼륨을 낮췄습니다."
+          "de": "Die Audiolautstärke wurde gesenkt.",
+          "fr": "Le volume audio a été réduit.",
+          "it": "Il volume dell’audio è stato abbassato.",
+          "ko-kr": "오디오 볼륨을 낮췄습니다.",
+          "es": "Se ha reducido el volumen del audio.",
+          "zh-cn": "降低音频音量。",
+          "zh-tw": "降低音訊音量。",
+          "ru": "Громкость звука уменьшена.",
+          "ja-jp": "音量を下げました。",
+          "pl": "Zmniejszono głośność dźwięku.",
+          "pt-br": "O volume do áudio foi reduzido."
         },
-        "changelogsSha256": "4c61d521455d727c3da0748005af361b3ac4c9f85c40c1e6f6afdb9e3b2bfe6d"
-      },
-      {
-        "version": "1.0.3",
-        "tag": "v1.0.3",
-        "minModVersion": "1.8.7.23",
-        "resourceFormat": 1,
-        "changelog": "压缩音频。",
-        "sourceCommit": "7613611a86ced923ed01667d0c6c4c819b1ebaf3",
-        "assets": [
-          {
-            "name": "HostUtilities.Resources.zip",
-            "size": 9405097,
-            "sha256": "99a8e019b7cdb483489e094f072982727da4a9b2941e34d6c473371ce0039dea"
-          },
-          {
-            "name": "HostUtilities.Resources.manifest",
-            "size": 70574,
-            "sha256": "96c1109a190323023bab04b3658049c6f933f7bb1cd46c0ee6f77a44fdebdf94"
-          },
-          {
-            "name": "release-metadata.json",
-            "size": 629,
-            "sha256": "2a97a55330e7fbdec8c7b0b14b1b830c4197318e188bb8b92e28133679d3e0f0"
-          }
-        ],
-        "publishedAt": "2026-10-15T22:36:47Z",
-        "changelogSha256": "9c3de9dd8aa3f099147ba831c84787734046ece3b0f1753f524b8710039a0209",
-        "changelogs": {
-          "zh-cn": "压缩音频。",
-          "en-us": "Compressed audio files to reduce resource package size.",
-          "ko-kr": "리소스 패키지의 크기를 줄이기 위해 오디오 파일을 압축했습니다."
-        },
-        "changelogsSha256": "d600e5c709ad5204bfda10e5d30d73e65c7dbcf6895902e2a238b6af582a16de"
+        "changelogsSha256": "2c563abb45152a541710ac6e1e494b8683c6c8b50a0cbfb03d1e2118b9ed6e6a"
       }
     ]
   },
