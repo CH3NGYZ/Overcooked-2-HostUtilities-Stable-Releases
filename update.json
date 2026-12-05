@@ -459,10 +459,10 @@
         "resourceFormat": 1,
         "forceUpdate": false,
         "changelogs": {
-            "zh-cn": "刷分模式是一种精简模式。开启后会关闭街机 MOD 的所有自定义面板（包括聊天面板），以及刷分时很少用到的功能。它不会对刷分产生任何增益。\n\n许多玩家误开刷分模式后反馈：「为什么聊天面板打不开了？」或「为什么很多功能都不见了？」\n\n因此，本版本隐藏了刷分模式的开关。确实需要使用时，请退出游戏，在 CFG 配置文件的 Hidden 分区找到 Use_Score_Mode，将其设为 true，再启动游戏。\n\n普通玩家请保持关闭，不要尝试开启刷分模式。",
-            "zh-tw": "刷分模式是一種精簡模式。開啟後會關閉街機 MOD 的所有自訂面板（包括聊天面板），以及刷分時很少用到的功能。它不會帶來任何刷分優勢。\n\n許多玩家誤開刷分模式後回報：「為什麼聊天面板打不開了？」或「為什麼很多功能都不見了？」\n\n因此，本版本隱藏了刷分模式的開關。確實需要使用時，請退出遊戲，在 CFG 設定檔的 Hidden 區段找到 Use_Score_Mode，將它設為 true，再啟動遊戲。\n\n一般玩家請保持關閉，不要嘗試開啟刷分模式。",
-            "en-us": "Score Mode is a lightweight mode. It disables all custom panels in the arcade mod, including the chat panel, and features rarely used when going for high scores. It does not give any scoring advantage.\n\nMany players enabled Score Mode by mistake and asked why they could no longer open the chat panel or find many of the mod's features.\n\nThis release hides the Score Mode toggle. If you specifically need it, close the game, set Use_Score_Mode to true in the Hidden section of the CFG file, and start the game again.\n\nFor normal play, leave Score Mode off.",
-            "ko-kr": "점수 모드는 기능을 줄인 간소화 모드입니다. 켜면 채팅 패널을 포함한 아케이드 모드의 모든 사용자 지정 패널과 점수 기록에 거의 쓰이지 않는 기능이 꺼집니다. 점수를 더 얻는 데 도움이 되지는 않습니다.\n\n많은 플레이어가 실수로 점수 모드를 켠 뒤 채팅 패널이 열리지 않거나 여러 기능이 사라졌다고 알려 주셨습니다.\n\n그래서 이번 버전에서는 점수 모드 스위치를 숨겼습니다. 꼭 필요한 경우 게임을 종료하고 CFG 설정 파일의 Hidden 섹션에서 Use_Score_Mode를 true로 바꾼 뒤 게임을 다시 시작하세요.\n\n일반적으로 플레이할 때는 점수 모드를 끈 상태로 두세요."
+          "zh-cn": "刷分模式是一种精简模式。开启后会关闭街机 MOD 的所有自定义面板（包括聊天面板），以及刷分时很少用到的功能。它不会对刷分产生任何增益。\n\n许多玩家误开刷分模式后反馈：「为什么聊天面板打不开了？」或「为什么很多功能都不见了？」\n\n因此，本版本隐藏了刷分模式的开关。确实需要使用时，请退出游戏，在 CFG 配置文件的 Hidden 分区找到 Use_Score_Mode，将其设为 true，再启动游戏。\n\n普通玩家请保持关闭，不要尝试开启刷分模式。",
+          "zh-tw": "刷分模式是一種精簡模式。開啟後會關閉街機 MOD 的所有自訂面板（包括聊天面板），以及刷分時很少用到的功能。它不會帶來任何刷分優勢。\n\n許多玩家誤開刷分模式後回報：「為什麼聊天面板打不開了？」或「為什麼很多功能都不見了？」\n\n因此，本版本隱藏了刷分模式的開關。確實需要使用時，請退出遊戲，在 CFG 設定檔的 Hidden 區段找到 Use_Score_Mode，將它設為 true，再啟動遊戲。\n\n一般玩家請保持關閉，不要嘗試開啟刷分模式。",
+          "en-us": "Score Mode is a lightweight mode. It disables all custom panels in the arcade mod, including the chat panel, and features rarely used when going for high scores. It does not give any scoring advantage.\n\nMany players enabled Score Mode by mistake and asked why they could no longer open the chat panel or find many of the mod's features.\n\nThis release hides the Score Mode toggle. If you specifically need it, close the game, set Use_Score_Mode to true in the Hidden section of the CFG file, and start the game again.\n\nFor normal play, leave Score Mode off.",
+          "ko-kr": "점수 모드는 기능을 줄인 간소화 모드입니다. 켜면 채팅 패널을 포함한 아케이드 모드의 모든 사용자 지정 패널과 점수 기록에 거의 쓰이지 않는 기능이 꺼집니다. 점수를 더 얻는 데 도움이 되지는 않습니다.\n\n많은 플레이어가 실수로 점수 모드를 켠 뒤 채팅 패널이 열리지 않거나 여러 기능이 사라졌다고 알려 주셨습니다.\n\n그래서 이번 버전에서는 점수 모드 스위치를 숨겼습니다. 꼭 필요한 경우 게임을 종료하고 CFG 설정 파일의 Hidden 섹션에서 Use_Score_Mode를 true로 바꾼 뒤 게임을 다시 시작하세요.\n\n일반적으로 플레이할 때는 점수 모드를 끈 상태로 두세요."
         },
         "tag": "v2.0.5",
         "version": "2.0.5",
@@ -569,41 +569,32 @@
         "minModVersion": "1.9.0",
         "resourceFormat": 1,
         "changelog": "降低音频音量。",
-        "sourceCommit": "2aeeba2361b0645271c66abf9ad0296e36e808c9",
+        "sourceCommit": "3e6ea650490164d60f9bfc78adce63042929b893",
         "assets": [
           {
             "name": "HostUtilities.Resources.zip",
-            "size": 9324882,
-            "sha256": "d1911e088bcb6c983e610cb7a192dce7a6a584e8f1a256769bf14221112ad299"
+            "size": 9324884,
+            "sha256": "951e4e7e381cc2c30fad330934858b0e34b760e86f5080c7d46a66e9444f27b4"
           },
           {
             "name": "HostUtilities.Resources.manifest",
             "size": 70749,
-            "sha256": "f7d9414007f3d1d2c440d9d75a0c42e311ad3e51244baea22a98cfbe5933a1a5"
+            "sha256": "d498670b4fe91a37b81085838713c30a764030bcf8194580654e4a0386630345"
           },
           {
             "name": "release-metadata.json",
-            "size": 1004,
-            "sha256": "c93ee020cd6574e7ab44aee3e1dee1e54d87e030cf542af66aac047f33827bb5"
+            "size": 551,
+            "sha256": "e6734d13804c6aeb022434ad386ed74f17949905d2eb19480b8c971d3cc9aaa1"
           }
         ],
-        "publishedAt": "2026-12-03T11:34:23Z",
+        "publishedAt": "2026-12-05T09:59:52Z",
         "changelogSha256": "696cddfefb3d1c47bc130f1722853cf2a4908e474df084c294a3524916abaeec",
         "changelogs": {
-          "en-us": "Reduced audio volume.",
-          "de": "Die Audiolautstärke wurde gesenkt.",
-          "fr": "Le volume audio a été réduit.",
-          "it": "Il volume dell’audio è stato abbassato.",
-          "ko-kr": "오디오 볼륨을 낮췄습니다.",
-          "es": "Se ha reducido el volumen del audio.",
           "zh-cn": "降低音频音量。",
-          "zh-tw": "降低音訊音量。",
-          "ru": "Громкость звука уменьшена.",
-          "ja-jp": "音量を下げました。",
-          "pl": "Zmniejszono głośność dźwięku.",
-          "pt-br": "O volume do áudio foi reduzido."
+          "en-us": "Reduced audio volume.",
+          "ko-kr": "오디오 볼륨을 낮췄습니다."
         },
-        "changelogsSha256": "2c563abb45152a541710ac6e1e494b8683c6c8b50a0cbfb03d1e2118b9ed6e6a"
+        "changelogsSha256": "4c61d521455d727c3da0748005af361b3ac4c9f85c40c1e6f6afdb9e3b2bfe6d"
       }
     ]
   },
