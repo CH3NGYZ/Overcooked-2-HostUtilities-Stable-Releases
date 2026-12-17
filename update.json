@@ -457,107 +457,21 @@
       {
         "minResourceVersion": "1.0.3",
         "resourceFormat": 1,
-        "forceUpdate": false,
         "changelogs": {
-          "zh-cn": "刷分模式是一种精简模式。开启后会关闭街机 MOD 的所有自定义面板（包括聊天面板），以及刷分时很少用到的功能。它不会对刷分产生任何增益。\n\n许多玩家误开刷分模式后反馈：「为什么聊天面板打不开了？」或「为什么很多功能都不见了？」\n\n因此，本版本隐藏了刷分模式的开关。确实需要使用时，请退出游戏，在 CFG 配置文件的 Hidden 分区找到 Use_Score_Mode，将其设为 true，再启动游戏。\n\n普通玩家请保持关闭，不要尝试开启刷分模式。",
-          "zh-tw": "刷分模式是一種精簡模式。開啟後會關閉街機 MOD 的所有自訂面板（包括聊天面板），以及刷分時很少用到的功能。它不會帶來任何刷分優勢。\n\n許多玩家誤開刷分模式後回報：「為什麼聊天面板打不開了？」或「為什麼很多功能都不見了？」\n\n因此，本版本隱藏了刷分模式的開關。確實需要使用時，請退出遊戲，在 CFG 設定檔的 Hidden 區段找到 Use_Score_Mode，將它設為 true，再啟動遊戲。\n\n一般玩家請保持關閉，不要嘗試開啟刷分模式。",
-          "en-us": "Score Mode is a lightweight mode. It disables all custom panels in the arcade mod, including the chat panel, and features rarely used when going for high scores. It does not give any scoring advantage.\n\nMany players enabled Score Mode by mistake and asked why they could no longer open the chat panel or find many of the mod's features.\n\nThis release hides the Score Mode toggle. If you specifically need it, close the game, set Use_Score_Mode to true in the Hidden section of the CFG file, and start the game again.\n\nFor normal play, leave Score Mode off.",
-          "ko-kr": "점수 모드는 기능을 줄인 간소화 모드입니다. 켜면 채팅 패널을 포함한 아케이드 모드의 모든 사용자 지정 패널과 점수 기록에 거의 쓰이지 않는 기능이 꺼집니다. 점수를 더 얻는 데 도움이 되지는 않습니다.\n\n많은 플레이어가 실수로 점수 모드를 켠 뒤 채팅 패널이 열리지 않거나 여러 기능이 사라졌다고 알려 주셨습니다.\n\n그래서 이번 버전에서는 점수 모드 스위치를 숨겼습니다. 꼭 필요한 경우 게임을 종료하고 CFG 설정 파일의 Hidden 섹션에서 Use_Score_Mode를 true로 바꾼 뒤 게임을 다시 시작하세요.\n\n일반적으로 플레이할 때는 점수 모드를 끈 상태로 두세요."
+          "en-us": "### Arcade Quick Menu\n- Redesigned❝The former Miscellaneous panel is now the Arcade Quick Menu, with shortcuts to the lobby, level selection, and chat.\n- Adjusted❝One-click restart, skip, and exit are now on the same row.\n\n### Panels and shortcuts\n- Redesigned❝Updated member management, the blacklist, and player history panels.\n- Fixed❝Opening chat no longer allows accidental kicks, restarts, or one-click exits.\n\n### Text chat\n- Improved❝Chat focuses the input box automatically and remembers the window position and size.\n- Added❝Paste images, save stickers, reply to messages, and right-click an avatar to mention the player.\n- Fixed❝Chat yields input to Mod Settings and keeps your draft when settings close.\n\n### Voice chat\n- Improved❝Live voice uses four player cards with individual mute and volume controls.\n- Improved❝Voice messages work independently of live voice and are automatically leveled on playback.\n\n### Latency display\n- Added❝Hide latency values and adjust when names and notes collapse.\n- Fixed❝Names no longer reappear when a round starts or when players automatically move into vacant slots.\n- Added❝If one player's latency rises by more than 50 ms during a round, their name can expand on its own.\n- Improved❝The latency display stays visible while loading and only hides when an in-game recipe card overlaps it for one second.\n\n### Arcade lobby and level selection\n- Improved❝Level selection now has three columns: themes, levels, and thumbnails.\n- Fixed❝The countdown toggle stays in place, and the cursor stays visible while waiting.\n- Adjusted❝One-click exit in the main menu: guests leave, hosts close multiplayer lobbies, and solo players stay put.\n\n### Score records and updates\n- Added❝Score records support replay.\n- Improved❝Updated how the mod, resources, and Mod Settings are updated.\n- Improved❝In-game update notes are grouped by section and can be viewed on the first launch after an update.",
+          "ko-kr": "### 아케이드 빠른 메뉴\n- 개편❝기존 기타 패널이 아케이드 빠른 메뉴로 바뀌어 대기실, 레벨 선택, 채팅에 빠르게 들어갈 수 있습니다.\n- 변경❝즉시 재시작, 레벨 건너뛰기, 나가기 버튼이 한 줄에 모였습니다.\n\n### 패널과 단축키\n- 개편❝플레이어 관리, 차단 목록, 플레이어 기록 패널을 새롭게 구성했습니다.\n- 수정❝채팅을 열어 둔 상태에서 실수로 추방, 재시작, 즉시 나가기가 실행되지 않습니다.\n\n### 텍스트 채팅\n- 개선❝채팅을 열면 입력란이 자동으로 활성화되며 창의 위치와 크기가 저장됩니다.\n- 추가❝이미지 붙여넣기, 스티커 저장, 답장, 아바타 우클릭으로 플레이어 멘션을 지원합니다.\n- 수정❝Mod Settings를 열면 입력 제어를 넘기고, 닫은 뒤에도 작성 중인 메시지를 유지합니다.\n\n### 음성 채팅\n- 개선❝실시간 음성 채팅에 네 자리 카드가 생겼으며 플레이어별로 음소거와 음량을 조절할 수 있습니다.\n- 개선❝음성 메시지는 실시간 음성 채팅과 별도로 작동하며 재생 음량을 자동으로 맞춥니다.\n\n### 지연 시간 표시\n- 추가❝지연 시간 수치를 숨기고 이름과 메모가 접히는 시간을 조절할 수 있습니다.\n- 수정❝라운드가 시작되거나 빈자리가 자동으로 채워져도 이름이 다시 나타나지 않습니다.\n- 추가❝라운드 중 특정 플레이어의 지연 시간이 50 ms 넘게 늘면 해당 이름만 다시 펼칠 수 있습니다.\n- 개선❝로딩 중에는 지연 표시를 유지하고, 라운드 중 레시피 카드가 1초 동안 겹칠 때만 숨깁니다.\n\n### 아케이드 대기실과 레벨 선택\n- 개선❝레벨 선택을 테마, 레벨, 미리보기의 세 열로 나눴습니다.\n- 수정❝카운트다운을 펼치거나 접어도 버튼이 움직이지 않으며 대기 중 커서가 사라지지 않습니다.\n- 변경❝메인 메뉴에서 즉시 나가기를 쓰면 게스트는 방을 나가고, 여러 명이 있을 때 호스트는 방을 닫습니다. 혼자라면 아무 동작도 하지 않습니다.\n\n### 점수 기록과 업데이트\n- 추가❝점수 기록에서 리플레이를 볼 수 있습니다.\n- 개선❝모드, 리소스, Mod Settings의 업데이트 방식을 개선했습니다.\n- 개선❝게임 내 업데이트 내역을 항목별로 나눴으며 업데이트 후 첫 실행에서 확인할 수 있습니다.",
+          "zh-cn": "### 街机快捷菜单\n- 重做❝原杂项面板改为「街机快捷菜单」，集中大厅、选关和聊天等常用入口。\n- 调整❝一键重开、跳关和退出放在同一排。\n\n### 面板与快捷键\n- 重做❝成员管理、黑名单和历史玩家面板。\n- 修复❝聊天面板打开时不再误触踢人、重开或一键退出。\n\n### 文字聊天\n- 优化❝打开聊天自动聚焦，并记住窗口位置和大小。\n- 新增❝支持粘贴图片、收藏表情、回复消息和右键头像提及。\n- 修复❝打开 Mod Settings 时让出输入，关闭后保留草稿。\n\n### 语音聊天\n- 优化❝实时语音改为四席卡片，可逐人静音和调音。\n- 优化❝语音留言独立于实时语音，播放音量自动均衡。\n\n### 延迟显示\n- 新增❝可隐藏延迟数值，并调整昵称和附言的收起时间。\n- 修复❝进局和自动补位不再重弹昵称。\n- 新增❝局内延迟涨幅超过 50 ms 时，可单独展开对应玩家的昵称。\n- 优化❝加载时保留延迟条，局内菜谱持续遮挡 1 秒才避让。\n\n### 街机大厅与选关\n- 优化❝选关改为三栏：主题、关卡、缩略图。\n- 修复❝倒计时按钮展开和收起时不再跳位，等待时鼠标不再消失。\n- 调整❝主菜单一键退出：客机离房、多人房主解散房间、单人不动作。\n\n### 刷分记录与更新\n- 新增❝刷分记录支持回放。\n- 优化❝本体、资源和 Mod Settings 更新。\n- 优化❝游戏内更新日志分区显示，更新后首次启动可查看本次改动。"
         },
-        "tag": "v2.0.5",
-        "version": "2.0.5",
+        "tag": "v2.1.0",
+        "version": "2.1.0",
         "assets": [
           {
             "name": "HostUtilities.zip",
-            "size": 452841,
-            "sha256": "acbe4daa0b53c3cf72e68ac37682f1e60f88872e2fab944c7f895a94595f3216"
+            "size": 2683449,
+            "sha256": "2904d58b387c9ae58bbd15df28ca51e8dd39163bfedc34752a168e5991a46583"
           }
         ],
-        "publishedAt": "2026-11-30T13:07:27Z"
-      },
-      {
-        "minResourceVersion": "1.0.3",
-        "resourceFormat": 1,
-        "forceUpdate": false,
-        "changelogs": {
-          "zh-cn": "优化启动时的检测更新流程",
-          "zh-tw": "最佳化啟動時的更新檢查流程",
-          "en-us": "Improved the update check at startup.",
-          "ko-kr": "시작 시 업데이트 확인 절차를 개선했습니다."
-        },
-        "tag": "v2.0.4",
-        "version": "2.0.4",
-        "assets": [
-          {
-            "name": "HostUtilities.zip",
-            "size": 452842,
-            "sha256": "06b682346c89fc4e0ecad67c49dee912769ccc474006c574cdde8716e9861f29"
-          }
-        ],
-        "publishedAt": "2026-11-26T13:38:35Z"
-      },
-      {
-        "minResourceVersion": "1.0.3",
-        "resourceFormat": 1,
-        "forceUpdate": false,
-        "changelogs": {
-          "zh-cn": "修复主菜单一键退出无响应的问题：客机可以退房，主机可以解散房间。",
-          "zh-tw": "修正主選單一鍵退出沒有反應的問題：客機可以離開房間，主機可以解散房間。",
-          "en-us": "Fixed an issue where Quick Exit did not respond in the main menu. Clients can now leave the lobby, and hosts can disband it.",
-          "ko-kr": "메인 메뉴에서 빠른 나가기가 작동하지 않던 문제를 수정했습니다. 이제 게스트는 방을 나갈 수 있고, 호스트는 방을 해산할 수 있습니다."
-        },
-        "tag": "v2.0.3",
-        "version": "2.0.3",
-        "assets": [
-          {
-            "name": "HostUtilities.zip",
-            "size": 432134,
-            "sha256": "2dfc62d7d8e5e16fc7749ce70f8a8855adec8c964742c7418c7a96136c622c43"
-          }
-        ],
-        "publishedAt": "2026-11-22T06:46:30Z"
-      },
-      {
-        "minResourceVersion": "1.0.3",
-        "resourceFormat": 1,
-        "forceUpdate": false,
-        "changelogs": {
-          "zh-cn": "修复客机掉线后无法通过链接再次加入的问题。",
-          "zh-tw": "修正客機斷線後無法透過連結再次加入的問題。",
-          "en-us": "Fixed an issue where clients could not rejoin via a link after disconnecting.",
-          "ko-kr": "클라이언트의 연결이 끊긴 후 링크를 통해 다시 참가할 수 없던 문제를 수정했습니다."
-        },
-        "tag": "v2.0.2",
-        "version": "2.0.2",
-        "assets": [
-          {
-            "name": "HostUtilities.zip",
-            "size": 430836,
-            "sha256": "fda2b94f6308a52f2cb174b7de23af36d78cc702806a0613bcf768de6fad5219"
-          }
-        ],
-        "publishedAt": "2026-11-18T14:09:53Z"
-      },
-      {
-        "minResourceVersion": "1.0.3",
-        "resourceFormat": 1,
-        "forceUpdate": false,
-        "changelogs": {
-          "zh-cn": "修复❝刷新房间状态按钮不可点的问题。",
-          "zh-tw": "修復❝無法點擊刷新房間狀態按鈕的問題。",
-          "en-us": "Fixed❝The Refresh Room State button could not be clicked.",
-          "ko-kr": "수정❝방 상태 새로 고침 버튼을 클릭할 수 없던 문제를 수정했습니다."
-        },
-        "tag": "v2.0.1",
-        "version": "2.0.1",
-        "assets": [
-          {
-            "name": "HostUtilities.zip",
-            "size": 416398,
-            "sha256": "00eee70324e390f3f3261d075db5cc8ace036331c3ef468ab4200e32f4d4a761"
-          }
-        ],
-        "publishedAt": "2026-11-15T18:47:39Z"
+        "publishedAt": "2026-12-17T22:13:24Z"
       }
     ]
   },
